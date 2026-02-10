@@ -47,6 +47,21 @@ genomic_preprocessing_pipeline/
 
 ## 📦 Installation
 
+## 📁 Data Files
+
+**Note:** Raw and processed data files are not included in this repository due to size constraints.
+
+To use this pipeline:
+1. Download data using `scripts/download_geo_data.py`
+2. Or use your own genomic CSV files in `data/raw/`
+3. Processed outputs will be saved to `data/processed/`
+
+Sample data can be generated using:
+```python
+from pipeline import generate_sample_genomic_data
+data = generate_sample_genomic_data(n_samples=500, n_genes=100)
+```
+
 ### Prerequisites
 - Python 3.8+
 - pip
