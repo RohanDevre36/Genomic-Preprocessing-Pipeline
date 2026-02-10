@@ -1,0 +1,9 @@
+{
+  "geo_id": "GSE68849",
+  "title": "Impact of influenza A on human plasmacytoid dendritic cells (pDC) gene expression",
+  "samples": 10,
+  "genes": 47321,
+  "value_column": "VALUE",
+  "download_date": "2026-02-10T00:17:37.272406",
+  "original_samples": 10
+}

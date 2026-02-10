@@ -1,0 +1,42 @@
+# Virtual Environment
+venv/
+genomic_venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data files (too large for GitHub)
+data/raw/*.csv
+data/processed/*.csv
+*.csv
+
+# Keep directory structure but not large files
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Results
+results/*.json
+results/*.png
+results/*.pdf
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

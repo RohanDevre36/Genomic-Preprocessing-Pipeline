@@ -1,0 +1,9 @@
+{
+  "geo_id": "GSE48558",
+  "title": "Expression data from normal and Malignant hematopoietic cells",
+  "samples": 170,
+  "genes": 32321,
+  "value_column": "VALUE",
+  "download_date": "2026-02-10T00:48:18.998404",
+  "original_samples": 170
+}
